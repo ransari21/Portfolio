@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
 2:I[6034,[],""]
 3:I[4112,[],""]
-:HL["/Portfolio/_next/static/css/6f223bb50d74753d.css","style"]
-0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Portfolio/_next/static/css/6f223bb50d74753d.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"__variable_8f16d0 __variable_c710fa antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"f6CjoIRdzCgO6dK-8474c"}
+:HL["/Portfolio/_next/static/css/0db86d2f3a4f093c.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Portfolio/_next/static/css/0db86d2f3a4f093c.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"__variable_8f16d0 __variable_c710fa antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Ejye3mF-nwH7KeiikqgFx"}
